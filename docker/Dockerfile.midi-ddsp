@@ -1,0 +1,29 @@
+FROM nvidia/cuda:12.1.0-devel-ubuntu22.04
+
+# Avoid interactive prompts
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Install Python 3.10 (MIDI-DDSP works best with 3.10)
+RUN apt-get update && apt-get install -y \
+    python3.10 python3.10-venv python3-pip \
+    libsndfile1 ffmpeg \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN ln -sf /usr/bin/python3.10 /usr/bin/python && \
+    ln -sf /usr/bin/pip3 /usr/bin/pip
+
+# Install MIDI-DDSP and dependencies
+RUN pip install --no-cache-dir \
+    midi-ddsp \
+    flask \
+    mido
+
+# Create working directory
+WORKDIR /app
+
+# Copy the server script
+COPY serve.py /app/serve.py
+
+EXPOSE 5001
+
+CMD ["python", "serve.py"]

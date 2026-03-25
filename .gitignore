@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+credentials.json
+
+# Data files (large / generated)
+data/input_audio/*
+data/input_scores/*
+data/input_midi/*
+data/output_midi/*
+data/output_audio/*
+data/output_reports/*
+data/logs/*
+data/jobs.db
+data/test_sample.mid
+data/PublicDomainScores/
+data/cache/
+data/omr_batch.log
+data/omr_batch_results.csv
+data/embeddings/
+data/midi_local/
+data/musicxml_cache/
+data/test_midi/
+data/midi_stats_v2.csv
+data/*.bak
+!data/*/.gitkeep
+
+# ML models
+clamp3/
+
+# Frontend build
+frontend/dist/
+
+# Large binaries (bundled tools & soundfonts)
+tools/bin/
+tools/include/
+tools/lib/
+soundfonts/*.sf2
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Screenshots / demo videos
+Screenshot/
+
+# Internal docs (specs, plans, roadmaps)
+docs/superpowers/
+docs/specs/
+docs/MVP_PLAN.md
+docs/M2_IMPLEMENTATION.md
+docs/roadmap-*.md
+docs/midi-download-guide.md
+docs/demo-script.md
+docs/demo-recording-guide.md
+docs/video.md
+docs/meinmsc-google-maps-extension*.md
+docs/midi-library-opportunities*.md
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code
+.claude/
+
+# uv lock (optional - uncomment to track)
+# uv.lock
+.superpowers/
