@@ -6,6 +6,8 @@ A browser-based classical music visualizer and discovery platform. Search, play,
 ![Python](https://img.shields.io/badge/python-3.11+-blue?style=flat-square)
 ![Vue](https://img.shields.io/badge/vue-3-green?style=flat-square)
 
+[中文文档](README_CN.md)
+
 ## Features
 
 **Playback & Visualization**
@@ -97,8 +99,8 @@ HQ Mode renders MIDI through FluidSynth with a SoundFont for dramatically better
    - **Linux:** `sudo apt install fluidsynth`
 
 2. Download a SoundFont (`.sf2` file) and place it in `soundfonts/default.sf2`:
-   - [FluidR3_GM](https://member.keymusician.com/Member/FluidR3_GM/index.html) (~140MB, recommended)
-   - [SGM](https://www.philscomputerlab.com/uploads/3/7/2/3/37231621/sgm-v2.01.sf2) (~250MB, better)
+   - [FluidR3_GM](https://github.com/urish/cinto/blob/master/FluidR3_GM.sf2) (~140MB, recommended)
+   - [MuseScore_General](https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General.sf2) (~200MB, good quality)
 
 ## Tech Stack
 
