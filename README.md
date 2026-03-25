@@ -8,6 +8,10 @@ A browser-based classical music visualizer and discovery platform. Search, play,
 
 [中文文档](README_CN.md)
 
+## Demo
+
+[![Watch the demo](https://img.youtube.com/vi/6QluZHnh2wM/maxresdefault.jpg)](https://youtu.be/6QluZHnh2wM)
+
 ## Features
 
 **Playback & Visualization**
